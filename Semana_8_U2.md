@@ -75,4 +75,15 @@ utilidad, pero no necesariamente provoca un fallo crítico.
 - Robótica.
 - Internet de las Cosas (IoT).
 - Microcontroladores como el ESP32.
+---
 
+## Referencias bibliográficas
+
+- IBM. (s.f.). What is a real-time operating system (RTOS)?
+  https://www.ibm.com/think/topics/real-time-operating-system
+
+- FreeRTOS. (s.f.). RTOS Fundamentals.
+  https://learn.freertos.org/Documentation/01-FreeRTOS-quick-start/01-Beginners-guide/01-RTOS-fundamentals
+
+- ARM. (s.f.). About Real Time Operating Systems.
+  https://support.arm.com/documentation/dui0335/a/rtos-support/about-real-time-operating-systems
