@@ -8,7 +8,7 @@ como el ESP32.
 
 Permite dividir un programa en diferentes tareas, asignarles
 prioridades y organizar su ejecución sin necesidad de colocar
-todas las instrucciones dentro de un único ciclo.
+todas las instrucciones dentro de un solo ciclo.
 
 ---
 
