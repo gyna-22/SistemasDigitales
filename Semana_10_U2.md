@@ -69,65 +69,7 @@ Por ejemplo, en un sistema de monitoreo de temperatura:
 
 ---
 
-## 5. Creación de una tarea en FreeRTOS
-
-La función `xTaskCreate()` permite crear una tarea indicando
-los siguientes parámetros:
-
-- Función que ejecutará la tarea.
-- Nombre de la tarea.
-- Tamaño de la pila (stack).
-- Parámetros que recibe la función.
-- Prioridad de la tarea.
-- Manejador o identificador de la tarea.
-
----
-
-## 6. Ejemplo básico con ESP32
-
-El siguiente ejemplo permite encender y apagar un LED utilizando
-una tarea de FreeRTOS en Arduino.
-
-```cpp
-void tareaLED(void *parameter) {
-    while (true) {
-        digitalWrite(2, HIGH);
-        vTaskDelay(pdMS_TO_TICKS(1000));
-
-        digitalWrite(2, LOW);
-        vTaskDelay(pdMS_TO_TICKS(1000));
-    }
-}
-
-void setup() {
-    pinMode(2, OUTPUT);
-
-    xTaskCreate(
-        tareaLED,
-        "Tarea LED",
-        2048,
-        NULL,
-        1,
-        NULL
-    );
-}
-
-void loop() {
-}
-```
-
-### ¿Cómo funciona?
-
-- Se configura el GPIO 2 como salida.
-- Se crea una tarea llamada `tareaLED`.
-- El LED se enciende y se apaga cada segundo.
-- `vTaskDelay()` bloquea temporalmente la tarea, permitiendo
-  que otras tareas puedan utilizar el procesador.
-- `pdMS_TO_TICKS()` convierte los milisegundos en ticks del sistema.
-
----
-
-## 7. Comunicación y sincronización entre tareas
+## 5. Comunicación y sincronización entre tareas
 
 ### Queues (Colas)
 
@@ -149,7 +91,7 @@ a la vez, evitando conflictos.
 
 ---
 
-## 8. Ventajas de utilizar FreeRTOS
+## 6. Ventajas de utilizar FreeRTOS
 
 - Permite organizar mejor el código.
 - Facilita la ejecución concurrente de tareas.
